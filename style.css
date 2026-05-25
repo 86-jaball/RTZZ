@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    min-height:100%;
+}
+
+body{
+    min-height:100dvh;
+    display:grid;
+    place-items:center;
+    padding:20px;
+    background:#d6d6d6;
+    font-family:'Rajdhani', sans-serif;
+}
+
+/* CARD */
+.card{
+    width:min(100%, 420px);
+    background:#efefef;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.card img{
+    width:100%;
+    display:block;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    background:#111;
+}
+
+/* TITLE */
+.card h1{
+    text-align:center;
+    font-family:'Bebas Neue', sans-serif;
+    font-size:clamp(2rem, 6vw, 3rem);
+    letter-spacing:4px;
+    color:#111;
+    padding:20px;
+}
+
+/* AUDIO */
+.card audio{
+    width:100%;
+    display:block;
+    padding:0 16px 20px;
+}
+
+audio::-webkit-media-controls-panel{
+    background:#e5e5e5;
+}
